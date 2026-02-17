@@ -10,7 +10,7 @@ This toolbox contains a set of scripts to evaluate and visualize the quality of 
     *   `numpy`
     *   `pandas`
     *   `tqdm`
-    *   `matplotlib` (for plots if needed)
+    *   `matplotlib` 
     
     **Special Libraries:**
     *   **GIPET** (or your SR model code): You must clone this repository.
