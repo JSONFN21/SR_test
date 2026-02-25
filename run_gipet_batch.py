@@ -12,7 +12,7 @@ import argparse
 # please change this path to where you installed the gipet library
 # the gipet library is required for this script to work
 # example: r"c:\users\yourname\documents\gipet"
-GIPET_ROOT = Path(r"`path to your folder`\libs\GIPET") # <<< change this >>>
+GIPET_ROOT = Path(r"c:\Users\JasonFred\OneDrive - clarkson.edu\Desktop\superresolution\libs\GIPET") # <<< change this >>>
 
 # add the ninja build tool to the system path if needed
 # example: r"c:\users\yourname\appdata\roaming\python\python39\scripts"

@@ -1,0 +1,10 @@
+
+temp_sr_input/
+temp_sr_output/
+temp_batch_input/
+temp_batch_output/
+*.log
+batch_run_log.txt
+metric_plots/
+__pycache__/
+*.pyc
